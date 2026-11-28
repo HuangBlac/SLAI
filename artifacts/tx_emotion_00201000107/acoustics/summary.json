@@ -1,0 +1,15 @@
+{
+  "duration_s": 4.413208333333333,
+  "active_span_s": 3.82,
+  "internal_quiet_intervals_s": [
+    [
+      1.82,
+      2.54
+    ]
+  ],
+  "span_without_internal_quiet_s": 3.0999999999999996,
+  "f0_median_hz": 234.1446923914325,
+  "syllables": 16,
+  "syllables_per_s": 4.18848167539267,
+  "syllables_per_s_excluding_pauses": 5.161290322580646
+}
