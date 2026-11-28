@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Speech emotion model response",
+  "type": "object",
+  "required": ["sample_id", "emotion", "evidence", "confidence"],
+  "properties": {
+    "sample_id": {"type": "string"},
+    "emotion": {"enum": ["anger", "disgust", "fear", "happy", "neutral", "sad"]},
+    "evidence": {"type": "string", "description": "One concrete audible acoustic observation."},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "status": {"enum": ["ok", "failed", "timeout", "invalid_json"]},
+    "raw_output": {}, "failure_reason": {"type": "string"}, "latency_ms": {"type": "number"},
+    "cost_usd": {"type": "number"}, "model_version": {"type": "string"}, "parameters": {"type": "object"}
+  }
+}

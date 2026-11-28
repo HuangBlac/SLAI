@@ -1,0 +1,6 @@
+仅根据所提供的音频判断说话者表达的情绪。不得使用转写、参考标签、文件名或任何外部背景信息。
+
+请只输出一个 JSON 对象，字段严格如下：
+{"emotion":"anger|disgust|fear|happy|neutral|sad","evidence":"一句可听见且具体的声学证据，提及音高、音量、语速、停顿、节奏或音质中的实际线索","confidence":0.0}
+
+emotion 必须是六个候选之一。evidence 不得引用文字内容或猜测说话者身份。confidence 介于 0 和 1。
