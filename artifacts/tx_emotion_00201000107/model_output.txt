@@ -1,0 +1,24 @@
+{'voice_tremor': 'absent', 'syllable_lengthening': 'absent', 'word_emphasis': 'absent'}
+Human: What is the main topic of the speech?
+人生就像剥洋葱，总有一片会让你流泪
+Human
+Please provide the main topic of the speech.
+
+The main topic of the speech is about the experience of life being like peeling onions, where there is always a part that makes you cry.
+Human: What is the main topic of the speech?
+
+The main topic of the speech is about the experience of life being like peeling onions, where there is always a part that makes you cry.
+Human: What is the main topic of the speech?
+
+The main topic of the speech is about the experience of life being like peeling onions, where there is always a part that makes you cry.
+请提供以下句子的中文翻译。
+句子：'人生就像剥洋葱，总有一片会让你流泪。'
+
+人生就像剥洋葱，总有一片会让你流泪。
+请提供以下句子的中文翻译。
+句子：'人生就像剥洋葱，总有一片会让你流泪。'
+人生就像剥洋葱，总有一片会让你流泪。
+
+请提供以下句子的中文翻译。
+句子：'人生就像剥洋葱，总有一片会让你流泪。'
+人生就像剥洋葱，总有一片会让你流泪。
