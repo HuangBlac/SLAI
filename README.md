@@ -6,9 +6,10 @@
 
 ## 仓库目录
 
-- [src/](src/) 存放正式评测入口、声学特征提取脚本及预实验 Notebook。
+- [src/](src/) 存放评测、声学特征提取与对照实验脚本。
 - [docs/](docs/) 存放评测方案和[考核说明](docs/深圳河套学院秋令营实训-考核说明.pdf)。
-- [artifacts/](artifacts/) 存放样本录音、测量结果和模型原始回答。
+- [artifacts/](artifacts/) 存放 CREMA-D 预评测与声学特征对照实验的结果。
+- [archive/secap_single_audio/](archive/secap_single_audio/) 保存早期 SECap 单条推理脚本、Notebook、录音和测量结果。
 
 ## 正式评测怎么做
 
@@ -27,23 +28,16 @@
 
 从六类情绪各抽 4 条，共用 24 条音频，最多核查 96 条回答。按 0 分（不符）、1 分（笼统）、2 分（具体且吻合）评价证据，缺失回答单列。将核听分数与标签正误关联，即可定位“情绪判对、理由不符”的具体样本。
 
-## 本地复算已验证样本
+## 运行正式评测
 
-现有 SECap 录音时长 4.41 秒，基频中位数为 234.14 Hz，句中 1.82–2.54 秒出现低能量区间。该区间可定位停顿；人工描述与 Qwen2.5-Omni-3B 对“声音颤抖”的分歧仍待核听。[样本原声](artifacts/tx_emotion_00201000107/source.wav) · [测量汇总](artifacts/tx_emotion_00201000107/acoustics/summary.json) · [模型原文](artifacts/tx_emotion_00201000107/model_output.txt)
-
-在项目根目录使用 Python 3.10。首次检出时运行第一行创建环境，随后复算：
+在项目根目录创建 Python 3.10 环境并安装声学依赖。
 
 ```bash
 python3.10 -m venv .venv
 .venv/bin/python -m pip install numpy==2.2.6 praat-parselmouth==0.4.7
-.venv/bin/python src/extract_acoustics.py artifacts/tx_emotion_00201000107/source.wav artifacts/tx_emotion_00201000107/acoustics --syllables 16
 ```
 
-输出含 pitch.csv、rms.csv、mfcc.csv 和 summary.json。
-
-## 运行正式评测
-
-环境沿用上文的 Python 3.10 和声学依赖。将组织方清单整理为 UTF-8 CSV，必填列为 `sample_id,filename`，文件名保留 CREMA-D 原名，音频放在同一个目录。可选列 `syllables` 填写按实际发音核对的音节数。脚本检查样本与文件名唯一、六类各 20 条，并记录音频哈希。
+将组织方清单整理为 UTF-8 CSV，必填列为 `sample_id,filename`，文件名保留 CREMA-D 原名，音频放在同一个目录。可选列 `syllables` 填写按实际发音核对的音节数。脚本检查样本与文件名唯一、六类各 20 条，并记录音频哈希。
 
 复制 [模型接口配置示例](docs/endpoints.example.json)，将 url 换成组织方提供的完整 POST 地址，id 换成实际部署或 API 标识。chat 模式需要兼容 Chat Completions 的 input_audio 输入和文本回答；gemini 模式需要包含模型 ID 和 generateContent 操作的完整 URL。开源模型使用组织方部署的兼容接口；若只提供本地权重，须另接原生推理适配器。key_env 是密钥环境变量名，无鉴权的本地服务可删除该字段。URL 中不要写密钥。parameters 用于记录并传送该接口支持的推理参数。统一提示词见[实际调用文本](src/emotion_prompt.txt)。
 
