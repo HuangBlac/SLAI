@@ -1,0 +1,9 @@
+仅根据所提供的音频判断说话者表达的情绪。不得使用转写、参考标签、文件名或任何外部背景信息。
+
+只输出一个 JSON 对象，不要输出 Markdown、代码块或任何额外文字。JSON 必须只有 emotion、evidence、confidence 三个字段，字段顺序如下：
+{"emotion":"","evidence":"","confidence":0}
+
+必须根据当前音频替换以上 JSON 骨架中的所有空值；不得原样复制骨架、提示词、字段说明或占位文本。
+emotion 必须且只能是 anger、disgust、fear、happy、neutral、sad 之一。
+evidence 必须是你新写的一句具体、可从当前音频听到的声学依据，可涉及音高、音量、语速、停顿、节奏或音质。
+confidence 必须是 0 到 1 之间的数字，仅表示自评信心。

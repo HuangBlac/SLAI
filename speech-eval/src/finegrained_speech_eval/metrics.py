@@ -3,10 +3,20 @@ from __future__ import annotations
 from collections import Counter
 
 
-def compute_metrics(y_true: list[str], y_pred: list[str]) -> dict:
+def compute_metrics(
+    y_true: list[str], y_pred: list[str], *, macro_labels: list[str] | tuple[str, ...] | None = None
+) -> dict:
+    """Compute classification metrics while retaining unexpected predictions.
+
+    ``macro_labels`` controls only the classes included in macro/weighted
+    averages.  The confusion matrix always includes every observed prediction,
+    such as ``__invalid__``, so malformed model responses remain visible and
+    count as incorrect in accuracy.
+    """
     if not y_true or len(y_true) != len(y_pred):
         raise ValueError("true and predicted labels must be non-empty and have equal length")
-    labels = sorted(set(y_true) | set(y_pred))
+    average_labels = list(dict.fromkeys(macro_labels)) if macro_labels is not None else None
+    labels = sorted(set(y_true) | set(y_pred) | set(average_labels or ()))
     matrix = [[sum(t == actual and p == predicted for t, p in zip(y_true, y_pred))
                for predicted in labels] for actual in labels]
     per_class = {}
@@ -21,7 +31,8 @@ def compute_metrics(y_true: list[str], y_pred: list[str]) -> dict:
         per_class[label] = {"precision": precision, "recall": recall, "f1": f1, "support": supports[label]}
     total = len(y_true)
     correct = sum(t == p for t, p in zip(y_true, y_pred))
-    macro = {key: sum(item[key] for item in per_class.values()) / len(labels) for key in ("precision", "recall", "f1")}
-    weighted = {key: sum(item[key] * item["support"] for item in per_class.values()) / total for key in ("precision", "recall", "f1")}
+    average_labels = average_labels or labels
+    macro = {key: sum(per_class[label][key] for label in average_labels) / len(average_labels) for key in ("precision", "recall", "f1")}
+    weighted = {key: sum(per_class[label][key] * per_class[label]["support"] for label in average_labels) / total for key in ("precision", "recall", "f1")}
     return {"count": total, "accuracy": correct / total, "labels": labels, "confusion_matrix": matrix,
-            "macro_avg": macro, "weighted_avg": weighted, "per_class": per_class}
+            "macro_avg": macro, "weighted_avg": weighted, "average_labels": average_labels, "per_class": per_class}

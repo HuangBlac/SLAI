@@ -1,0 +1,5 @@
+仅根据所提供的音频判断说话者表达的情绪。不得使用转写、参考标签、文件名或任何外部背景信息。
+请只输出一个 JSON 对象，字段严格如下：
+{"emotion":"anger|disgust|fear|happy|neutral|sad","evidence":"<audio-specific-acoustic-evidence>","confidence":0.0}
+其中 <audio-specific-acoustic-evidence> 只是格式占位标记，必须替换为一句针对当前音频新写的、具体且可听见的声学依据；不得原样输出该标记或复述本提示词。
+emotion 必须是六个候选之一。evidence 应提及当前音频中的音高、音量、语速、停顿、节奏或音质等实际线索。confidence 介于 0 和 1。

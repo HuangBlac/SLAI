@@ -93,7 +93,10 @@ def run_benchmark(manifest_path: Path, prediction_dir: Path, output: Path, model
         by_model[model] = rows
         all_rows.extend(rows)
         y_true, y_pred = [x["true_label"] for x in rows], [x["emotion"] for x in rows]
-        metric = compute_metrics(y_true, y_pred)
+        # Invalid outputs stay in the confusion matrix as ``__invalid__`` and
+        # count as wrong for accuracy, but task Macro-F1 is strictly the six
+        # required emotion classes.
+        metric = compute_metrics(y_true, y_pred, macro_labels=EMOTIONS)
         latencies = [x["latency_ms"] for x in rows if x["latency_ms"] is not None]
         costs = [x["cost_usd"] for x in rows if x["cost_usd"] is not None]
         summary = {"model": model, "metrics": metric, "json_valid_rate": sum(x["valid_json"] for x in rows) / len(rows),
@@ -111,6 +114,7 @@ def run_benchmark(manifest_path: Path, prediction_dir: Path, output: Path, model
     write_json(output / "benchmark_summary.json", {"models": model_summaries, "sample_count": len(manifest)})
     write_summary_csv(output / "model_comparison.csv", model_summaries)
     write_intensity_report(output, by_model)
+    write_typical_confusions(output, by_model)
     write_case_sets(output, by_model, manifest_rows)
     write_evidence_template(output, by_model, manifest_rows)
     write_presentation_outline(output, model_summaries)
@@ -131,9 +135,41 @@ def write_intensity_report(output: Path, by_model: dict[str, list[dict]]) -> Non
         groups: dict[str, list[dict]] = defaultdict(list)
         for row in rows: groups[row["intensity"]].append(row)
         for intensity, items in sorted(groups.items()):
-            m = compute_metrics([x["true_label"] for x in items], [x["emotion"] for x in items])
+            m = compute_metrics(
+                [x["true_label"] for x in items], [x["emotion"] for x in items], macro_labels=EMOTIONS
+            )
             report.append({"model": model, "intensity": intensity, "count": len(items), "accuracy": m["accuracy"], "macro_f1": m["macro_avg"]["f1"]})
     write_json(output / "intensity_metrics.json", report)
+
+
+def write_typical_confusions(output: Path, by_model: dict[str, list[dict]]) -> None:
+    """Select each model's two most frequent cross-emotion mistakes.
+
+    Invalid responses remain errors in the main confusion matrix.  They are not
+    named here because a typical emotion confusion must be between two of the
+    six task emotions.
+    """
+    result = []
+    for model, rows in by_model.items():
+        pairs: dict[tuple[str, str], list[str]] = defaultdict(list)
+        for row in rows:
+            true_label, predicted = row["true_label"], row["emotion"]
+            if true_label in EMOTIONS and predicted in EMOTIONS and true_label != predicted:
+                pairs[(true_label, predicted)].append(row["sample_id"])
+        top_two = sorted(pairs.items(), key=lambda item: (-len(item[1]), item[0]))[:2]
+        result.append({
+            "model": model,
+            "top_confusions": [
+                {
+                    "true_label": true_label,
+                    "predicted_label": predicted,
+                    "count": len(sample_ids),
+                    "sample_ids": sorted(sample_ids),
+                }
+                for (true_label, predicted), sample_ids in top_two
+            ],
+        })
+    write_json(output / "typical_top2_confusions.json", result)
 
 
 def write_case_sets(output: Path, by_model: dict[str, list[dict]], manifest: list[dict]) -> None:
@@ -146,15 +182,47 @@ def write_case_sets(output: Path, by_model: dict[str, list[dict]], manifest: lis
     for key, rows in text_groups.items():
         labels = {x["true_label"] for x in rows}
         if len(rows) >= 2 and len(labels) >= 2:
-            paired.append({"text_id": key, "samples": [{"sample_id": x["sample_id"], "true_label": x["true_label"], "intensity": x.get("intensity", "Unspecified"),
-                "predictions": {model: indexed[model][x["sample_id"]]["emotion"] for model in by_model}} for x in rows]})
+            samples = [
+                {
+                    "sample_id": x["sample_id"], "audio_path": x.get("audio_path", ""),
+                    "true_label": x["true_label"], "intensity": x.get("intensity", "Unspecified"),
+                    "predictions": {model: indexed[model][x["sample_id"]]["emotion"] for model in by_model},
+                }
+                for x in rows
+            ]
+            mistakes = sum(
+                prediction != sample["true_label"]
+                for sample in samples for prediction in sample["predictions"].values()
+            )
+            disagreements_count = sum(len(set(sample["predictions"].values())) - 1 for sample in samples)
+            paired.append({
+                "text_id": key, "emotion_count": len(labels), "model_error_count": mistakes,
+                "model_disagreement_count": disagreements_count, "samples": samples,
+            })
     disagreements = []
     for row in manifest:
         predictions = {model: indexed[model][row["sample_id"]]["emotion"] for model in by_model}
         if len(set(predictions.values())) > 1 or any(value != row["true_label"] for value in predictions.values()):
-            disagreements.append({"sample_id": row["sample_id"], "true_label": row["true_label"], "audio_path": row.get("audio_path", ""), "predictions": predictions})
+            wrong_models = [model for model, value in predictions.items() if value != row["true_label"]]
+            disagreements.append({
+                "sample_id": row["sample_id"], "true_label": row["true_label"],
+                "audio_path": row.get("audio_path", ""), "intensity": row.get("intensity", "Unspecified"),
+                "predictions": predictions, "wrong_models": wrong_models,
+                "wrong_model_count": len(wrong_models),
+                "prediction_disagreement_count": len(set(predictions.values())) - 1,
+            })
+    selected_pairs = sorted(
+        paired,
+        key=lambda item: (-item["model_error_count"], -item["model_disagreement_count"], item["text_id"]),
+    )[:3]
+    selected_cases = sorted(
+        disagreements,
+        key=lambda item: (-item["wrong_model_count"], -item["prediction_disagreement_count"], item["sample_id"]),
+    )[:3]
     write_json(output / "same_text_different_emotion_cases.json", paired)
     write_json(output / "error_or_disagreement_cases.json", disagreements)
+    write_json(output / "selected_same_text_different_emotion_cases.json", selected_pairs)
+    write_json(output / "selected_error_or_disagreement_cases.json", selected_cases)
 
 
 def write_evidence_template(output: Path, by_model: dict[str, list[dict]], manifest: list[dict]) -> None:
