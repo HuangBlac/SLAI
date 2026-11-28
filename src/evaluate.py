@@ -66,7 +66,7 @@ def parse(raw):
     return "invalid_fields", {}
 
 
-def request_for(cfg, audio):
+def request_for(cfg, audio, prompt=PROMPT):
     data = base64.b64encode(audio).decode("ascii")
     headers = {"Content-Type": "application/json"}
     key = os.environ[cfg["key_env"]] if cfg.get("key_env") else None
@@ -75,12 +75,12 @@ def request_for(cfg, audio):
         if key:
             headers["x-goog-api-key"] = key
         body = dict(contents=[dict(parts=[{"inline_data": {"mime_type": "audio/wav", "data": data}},
-                                          {"text": PROMPT}])], generationConfig=params)
+                                          {"text": prompt}])], generationConfig=params)
     else:
         if key:
             headers["Authorization"] = "Bearer " + key
         content = [{"type": "input_audio", "input_audio": {"data": data, "format": "wav"}},
-                   {"type": "text", "text": PROMPT}]
+                   {"type": "text", "text": prompt}]
         body = dict(params, model=cfg["id"], messages=[dict(role="user", content=content)])
     return urllib.request.Request(cfg["url"], json.dumps(body).encode(), headers)
 

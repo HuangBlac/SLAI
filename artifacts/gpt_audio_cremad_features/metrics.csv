@@ -1,0 +1,2 @@
+model,accuracy,macro_f1,json_valid,fields_valid,calls_with_outcome,unknown_outcome,mean_latency_s,p95_latency_s,cost_records,reported_cost_sum
+GPT-Audio-1.5,0.3,0.26830299379318984,1.0,1.0,120,0,2.4999887524415194,3.2401786978996823,0,

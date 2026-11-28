@@ -1,0 +1,3 @@
+condition,n,correct,accuracy,macro_f1,predicted_neutral,predicted_neutral_rate
+audio_only,120,33,0.275,0.2216774285739803,97,0.8083333333333333
+audio_and_features,120,36,0.3,0.26830299379318984,76,0.6333333333333333

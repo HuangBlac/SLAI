@@ -72,3 +72,18 @@ evaluate.py 在发请求前向 run.sqlite 登记样本与模型组合。重复�
 - **差异与错误**：每个模型分析两类典型混淆，按 Low、Medium、High 和 Unspecified 分组；至少分析 3 组同文本不同情绪录音和 3 条错判或模型分歧案例。
 - **输出与开销**：报告 JSON 有效率、平均及 P95 延迟、闭源接口调用量和费用。
 - **交付文件**：评测代码或 Notebook、逐条预测 CSV/JSONL、指标汇总表、四模型对比图、混淆矩阵，以及汇报声学证据质量的 5–6 页 PPT。
+
+## GPT-Audio-1.5 声学特征对照实验
+
+沿用单模型预评测的 120 条录音，并从基线数据库读取原提示词、模型 ID 和请求参数。实验组在原提示词后追加每条录音的时长、有效跨度、扣除内部低能量段的跨度、内部低能量区间、F0 中位数和分位差、整体 RMS 电平，以及逐帧 MFCC 的 14 维均值（c0 至 c13）。文件名、样本编号和表演标签只用于本地匹配。用于比较的音频基线是补跑后的完整结果。
+
+在项目根目录配置原接口的 GPT_AUDIO_KEY，准备同一批 WAV 和先前导出的逐帧声学特征后执行：
+
+```bash
+.venv/bin/python src/run_acoustic_comparison.py artifacts/gpt_audio_cremad_pilot/retry_26/run.sqlite .local/gpt-audio/AudioWAV artifacts/gpt_audio_cremad_pilot/acoustic_summary.csv .local/gpt-audio/acoustics artifacts/gpt_audio_cremad_features
+.venv/bin/python src/score_evaluation.py artifacts/gpt_audio_cremad_features
+```
+
+实验数据库的 setup 表保存每条录音实际追加的文本，attempts 表保留每次请求结果。
+
+120 条均返回合规回答。加入声学摘要后，准确率由 27.5% 升至 30.0%，Macro-F1 由 0.2217 升至 0.2683，中性预测由 97 条降至 76 条。逐条配对有 9 条由错转对、6 条由对转错。[两组指标](artifacts/gpt_audio_cremad_features/condition_comparison.csv) · [实验组逐条结果](artifacts/gpt_audio_cremad_features/predictions.csv)

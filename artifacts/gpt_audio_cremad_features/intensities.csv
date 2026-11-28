@@ -1,0 +1,5 @@
+model,intensity,n,accuracy
+GPT-Audio-1.5,Low,15,0.13333333333333333
+GPT-Audio-1.5,Medium,15,0.13333333333333333
+GPT-Audio-1.5,High,15,0.4
+GPT-Audio-1.5,Unspecified,75,0.3466666666666667
