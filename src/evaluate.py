@@ -120,7 +120,12 @@ def invoke(req, cfg):
 def run(args):
     samples = read_manifest(args.manifest, args.audio)
     configs = json.loads(args.config.read_text())
-    if set(configs) != set(MODELS):
+    model = getattr(args, "model", None)
+    if model:
+        if model not in configs:
+            raise ValueError(f"Missing endpoint configuration for {model}")
+        configs = {model: configs[model]}
+    elif set(configs) != set(MODELS):
         raise ValueError("Configure exactly the four task models")
     for cfg in configs.values():
         if cfg["protocol"] not in ("chat", "gemini") or not cfg["id"] or not cfg["url"].startswith(("https://", "http://")):
@@ -164,4 +169,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for arg in ("manifest", "audio", "config", "output"):
         parser.add_argument(arg, type=Path)
+    parser.add_argument("--model", choices=MODELS, help="Run one model in a separate output directory")
     run(parser.parse_args())

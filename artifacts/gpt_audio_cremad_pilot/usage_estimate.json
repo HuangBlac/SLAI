@@ -1,0 +1,24 @@
+{
+  "sample_count": 120,
+  "statuses": {
+    "valid": 94,
+    "call_failed": 26
+  },
+  "usage_records": 94,
+  "tokens": {
+    "text_input": 16732,
+    "audio_input": 2328,
+    "cached_input": 0,
+    "text_output": 3645,
+    "audio_output": 0
+  },
+  "list_price_usd_per_million": {
+    "text_input": 2.5,
+    "audio_input": 32,
+    "text_output": 10,
+    "audio_output": 64
+  },
+  "price_source": "https://developers.openai.com/api/docs/models/gpt-audio-1.5",
+  "note": "Estimate for requests with reported usage before discounts; excludes the separate SECap connectivity test and any unreported usage. Not a bill.",
+  "estimated_usd": 0.152776
+}

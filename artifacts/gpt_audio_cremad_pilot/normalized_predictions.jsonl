@@ -1,0 +1,120 @@
+{"sample_id": "sample_001", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪起伏或声音变化", "confidence": 0.84}}
+{"sample_id": "sample_002", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "sad", "evidence": "从开头到结尾语调低沉、声线略显颤抖，缺乏能量，表现出持续的低落情绪", "confidence": 0.79}}
+{"sample_id": "sample_003", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整体语速平稳，音调和声线没有明显起伏变化", "confidence": 0.68}}
+{"sample_id": "sample_004", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，音量和声调没有明显起伏变化。", "confidence": 0.82}}
+{"sample_id": "sample_005", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动或强调", "confidence": 0.84}}
+{"sample_id": "sample_006", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语速平稳、声调平淡，没有明显的情绪波动", "confidence": 0.64}}
+{"sample_id": "sample_007", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，声音没有明显起伏或情绪波动。", "confidence": 0.82}}
+{"sample_id": "sample_008", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语速平稳，音调和音量没有明显起伏", "confidence": 0.73}}
+{"sample_id": "sample_009", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪起伏或强调。", "confidence": 0.82}}
+{"sample_id": "sample_010", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动或音调起伏", "confidence": 0.72}}
+{"sample_id": "sample_011", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "sad", "evidence": "全程声音较低沉，语调下滑，听起来情绪低落。", "confidence": 0.75}}
+{"sample_id": "sample_012", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音高或音量起伏变化", "confidence": 0.83}}
+{"sample_id": "sample_013", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音调起伏或情绪波动。", "confidence": 0.79}}
+{"sample_id": "sample_014", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动和声调变化", "confidence": 0.8}}
+{"sample_id": "sample_015", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "happy", "evidence": "整个语句声音上扬，语调轻快流畅", "confidence": 0.83}}
+{"sample_id": "sample_016", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音高起伏或情绪波动。", "confidence": 0.86}}
+{"sample_id": "sample_017", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个语音过程中语调平稳，没有明显的情绪起伏或音量变化", "confidence": 0.8}}
+{"sample_id": "sample_018", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语速平稳、音调变化不大，语气平静", "confidence": 0.78}}
+{"sample_id": "sample_019", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动或语气加重。", "confidence": 0.72}}
+{"sample_id": "sample_020", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个语音过程中语调平缓，无明显起伏或情绪波动。", "confidence": 0.85}}
+{"sample_id": "sample_021", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "anger", "evidence": "语气中音量较高，声音紧绷，语速略快，呈现出明显的压迫感", "confidence": 0.85}}
+{"sample_id": "sample_022", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "anger", "evidence": "声音在开头和中段音量大，语气尖锐且有力，透露出明显的情绪激动", "confidence": 0.86}}
+{"sample_id": "sample_023", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_024", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个短句语气平稳，没有明显的情绪起伏或强调", "confidence": 0.69}}
+{"sample_id": "sample_025", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个片段语速平稳、语调均匀，没有明显的情绪波动", "confidence": 0.78}}
+{"sample_id": "sample_026", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音声调平稳、音量均匀，没有明显情绪起伏", "confidence": 0.83}}
+{"sample_id": "sample_027", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪起伏或声音变化。", "confidence": 0.78}}
+{"sample_id": "sample_028", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语气平稳，没有明显的语调起伏或情绪波动，从头到尾保持一致的语速和音量。", "confidence": 0.66}}
+{"sample_id": "sample_029", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显情绪起伏，声音强度和节奏均匀。", "confidence": 0.84}}
+{"sample_id": "sample_030", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_031", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_032", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_033", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_034", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳、音量适中，没有明显的情绪波动", "confidence": 0.82}}
+{"sample_id": "sample_035", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整体语调平缓，没有明显的情绪波动或声音张力", "confidence": 0.72}}
+{"sample_id": "sample_036", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪起伏或高低变化。", "confidence": 0.75}}
+{"sample_id": "sample_037", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语气平稳，没有明显的起伏或情绪波动", "confidence": 0.83}}
+{"sample_id": "sample_038", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音高波动或情绪起伏", "confidence": 0.78}}
+{"sample_id": "sample_039", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动", "confidence": 0.78}}
+{"sample_id": "sample_040", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语速平稳，语调中没有明显的情绪波动", "confidence": 0.84}}
+{"sample_id": "sample_041", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动或音量变化", "confidence": 0.72}}
+{"sample_id": "sample_042", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语速平稳，语调平直，没有明显的情绪波动。", "confidence": 0.78}}
+{"sample_id": "sample_043", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪起伏。", "confidence": 0.83}}
+{"sample_id": "sample_044", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语速平稳，音调没有明显波动", "confidence": 0.78}}
+{"sample_id": "sample_045", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音高或音量波动。", "confidence": 0.82}}
+{"sample_id": "sample_046", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪起伏或语速的变化", "confidence": 0.8}}
+{"sample_id": "sample_047", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语调平稳，没有明显的情绪起伏或音量变化", "confidence": 0.76}}
+{"sample_id": "sample_048", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音的语调平稳，没有明显的情绪波动", "confidence": 0.78}}
+{"sample_id": "sample_049", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音量起伏或情绪波动", "confidence": 0.77}}
+{"sample_id": "sample_050", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，音色和音量几乎没有波动", "confidence": 0.78}}
+{"sample_id": "sample_051", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个语音语调平稳，没有明显的情绪波动或音量变化。", "confidence": 0.8}}
+{"sample_id": "sample_052", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语速平稳，音调没有明显波动，声音表现平淡。", "confidence": 0.89}}
+{"sample_id": "sample_053", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_054", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_055", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_056", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_057", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_058", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_059", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_060", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_061", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_062", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_063", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_064", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_065", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "anger", "evidence": "在开头语气中声音较为紧绷并伴有提高的声调，整体语速较快显得有些压迫感", "confidence": 0.71}}
+{"sample_id": "sample_066", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音高波动或情绪激动迹象", "confidence": 0.78}}
+{"sample_id": "sample_067", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个语音过程中语调平稳，没有明显的高低变化或情绪波动", "confidence": 0.8}}
+{"sample_id": "sample_068", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语速平稳，音调和音量没有明显起伏变化", "confidence": 0.75}}
+{"sample_id": "sample_069", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有出现明显的情绪波动或声线变化", "confidence": 0.83}}
+{"sample_id": "sample_070", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "全程语速平稳，音调平直，没有明显的情绪波动", "confidence": 0.72}}
+{"sample_id": "sample_071", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音高波动或情绪起伏", "confidence": 0.76}}
+{"sample_id": "sample_072", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "从头到尾语调平稳，音量和语速都没有明显起伏", "confidence": 0.76}}
+{"sample_id": "sample_073", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语调平稳，没有明显的情绪波动或声调变化", "confidence": 0.83}}
+{"sample_id": "sample_074", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整体语调平稳，没有明显的音高起伏或情绪波动", "confidence": 0.73}}
+{"sample_id": "sample_075", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句语调平稳，没有明显的情绪起伏，声音平静均匀。", "confidence": 0.78}}
+{"sample_id": "sample_076", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动或声音变化。", "confidence": 0.76}}
+{"sample_id": "sample_077", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，音量和语速均匀，不带明显情绪波动", "confidence": 0.82}}
+{"sample_id": "sample_078", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动或变化", "confidence": 0.78}}
+{"sample_id": "sample_079", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个语音语调平稳，没有明显的情绪波动", "confidence": 0.82}}
+{"sample_id": "sample_080", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话的语调平稳，没有明显的情绪起伏", "confidence": 0.78}}
+{"sample_id": "sample_081", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的高低起伏或情绪波动。", "confidence": 0.83}}
+{"sample_id": "sample_082", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "fear", "evidence": "从头到尾声音略显紧张，语调有些颤抖", "confidence": 0.73}}
+{"sample_id": "sample_083", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音高波动或情绪起伏", "confidence": 0.76}}
+{"sample_id": "sample_084", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段话语语调平稳，没有明显的情绪波动或变化。", "confidence": 0.73}}
+{"sample_id": "sample_085", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_086", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音高波动或情绪起伏", "confidence": 0.74}}
+{"sample_id": "sample_087", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动或声调变化", "confidence": 0.86}}
+{"sample_id": "sample_088", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整体语速平稳，语调平淡，没有明显的情绪波动", "confidence": 0.82}}
+{"sample_id": "sample_089", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "fear", "evidence": "在“啊”音拖长部分声调明显升高，语速略快，语气紧张", "confidence": 0.8}}
+{"sample_id": "sample_090", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_091", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_092", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段话语语速平稳，音调没有明显波动，语气保持平和一致。", "confidence": 0.82}}
+{"sample_id": "sample_093", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语调平稳，没有明显的音量波动或情绪起伏", "confidence": 0.78}}
+{"sample_id": "sample_094", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_095", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_096", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_097", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_098", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_099", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整体语调平稳，没有明显的语气波动或情绪化的声音表现", "confidence": 0.82}}
+{"sample_id": "sample_100", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "anger", "evidence": "说话人在开头语气较为尖锐，声音有明显的紧张感和强调", "confidence": 0.7}}
+{"sample_id": "sample_101", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "语气平稳没有明显的起伏变化，整体表现中性平淡", "confidence": 0.75}}
+{"sample_id": "sample_102", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语速平稳、语调均匀，没有明显的情绪波动或声调起伏", "confidence": 0.82}}
+{"sample_id": "sample_103", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "anger", "evidence": "整个句子中语调明显偏高且声音有力度，尤其在句尾表现出强烈的压迫感。", "confidence": 0.92}}
+{"sample_id": "sample_104", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的音高或音量变化", "confidence": 0.68}}
+{"sample_id": "sample_105", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "sad", "evidence": "整句话的语调低沉平缓，末尾音量略微下降，显得有些沮丧", "confidence": 0.79}}
+{"sample_id": "sample_106", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句语调平稳，没有明显的音高起伏或情绪波动", "confidence": 0.78}}
+{"sample_id": "sample_107", "model": "GPT-Audio-1.5", "raw_status": "call_failed", "status": "call_failed", "output": null}
+{"sample_id": "sample_108", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "fear", "evidence": "整体语调提高且声音略显紧张，尤其在句尾有明显的颤抖感。", "confidence": 0.68}}
+{"sample_id": "sample_109", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "sad", "evidence": "整体语调较低沉，声线在句尾略有下沉，给人一种情绪低落的感觉。", "confidence": 0.73}}
+{"sample_id": "sample_110", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个语句语调平稳，没有明显的情绪波动", "confidence": 0.72}}
+{"sample_id": "sample_111", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动或重音变化", "confidence": 0.83}}
+{"sample_id": "sample_112", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个语音过程中语调平稳，没有明显的情绪波动或力度变化。", "confidence": 0.76}}
+{"sample_id": "sample_113", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "happy", "evidence": "讲话过程中语调轻快，结尾略微上扬，声音听起来有愉悦感", "confidence": 0.79}}
+{"sample_id": "sample_114", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动或强调", "confidence": 0.72}}
+{"sample_id": "sample_115", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "sad", "evidence": "整段语音语调低沉，声音缺乏起伏，表现出明显的沮丧感", "confidence": 0.77}}
+{"sample_id": "sample_116", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪波动", "confidence": 0.86}}
+{"sample_id": "sample_117", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整句话语音平稳，无明显情绪起伏或音高变化", "confidence": 0.82}}
+{"sample_id": "sample_118", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整段语音语调平稳，没有明显的情绪起伏", "confidence": 0.85}}
+{"sample_id": "sample_119", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "fear", "evidence": "讲话过程中语调偏高且有紧张感，声线略微颤抖", "confidence": 0.78}}
+{"sample_id": "sample_120", "model": "GPT-Audio-1.5", "raw_status": "valid", "status": "valid", "output": {"emotion": "neutral", "evidence": "整个语音过程中语调平稳，没有明显的高低起伏，声音表现平淡", "confidence": 0.76}}

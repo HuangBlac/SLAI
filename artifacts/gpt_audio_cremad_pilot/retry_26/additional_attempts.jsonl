@@ -1,0 +1,2 @@
+{"sample_id": "sample_095", "model": "GPT-Audio-1.5", "called_at": "2026-11-28T02:53:50.806635+00:00", "raw": "", "status": "call_failed", "actual_version": null, "usage": null, "cost": null, "error": "<urlopen error [Errno 61] Connection refused>", "latency_s": 5.012202250014525}
+{"sample_id": "sample_107", "model": "GPT-Audio-1.5", "called_at": "2026-11-28T02:53:53.831390+00:00", "raw": "", "status": "call_failed", "actual_version": null, "usage": null, "cost": null, "error": "<urlopen error [Errno 61] Connection refused>", "latency_s": 5.013001832994632}

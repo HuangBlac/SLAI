@@ -1,0 +1,94 @@
+sample_id,filename,sentence,speaker,intensity,truth,model,emotion,evidence,confidence,status,error,latency_s
+sample_001,1014_IWL_FEA_XX.wav,IWL,1014,Unspecified,fear,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪起伏或声音变化,0.84,valid,,2.6133203750068787
+sample_002,1078_TIE_DIS_XX.wav,TIE,1078,Unspecified,disgust,GPT-Audio-1.5,sad,从开头到结尾语调低沉、声线略显颤抖，缺乏能量，表现出持续的低落情绪,0.79,valid,,2.8027872499951627
+sample_003,1015_IWW_HAP_XX.wav,IWW,1015,Unspecified,happy,GPT-Audio-1.5,neutral,整体语速平稳，音调和声线没有明显起伏变化,0.68,valid,,2.691339417011477
+sample_004,1089_IEO_SAD_MD.wav,IEO,1089,Medium,sad,GPT-Audio-1.5,neutral,整段语音语调平稳，音量和声调没有明显起伏变化。,0.82,valid,,2.336051708989544
+sample_006,1005_TAI_DIS_XX.wav,TAI,1005,Unspecified,disgust,GPT-Audio-1.5,neutral,整句话语速平稳、声调平淡，没有明显的情绪波动,0.64,valid,,2.6144523329858202
+sample_007,1055_IEO_HAP_HI.wav,IEO,1055,High,happy,GPT-Audio-1.5,neutral,整段语音语调平稳，声音没有明显起伏或情绪波动。,0.82,valid,,2.089513624989195
+sample_009,1070_IEO_FEA_LO.wav,IEO,1070,Low,fear,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪起伏或强调。,0.82,valid,,2.2769874160003383
+sample_010,1078_TIE_SAD_XX.wav,TIE,1078,Unspecified,sad,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪波动或音调起伏,0.72,valid,,2.2683306249964517
+sample_011,1028_WSI_FEA_XX.wav,WSI,1028,Unspecified,fear,GPT-Audio-1.5,sad,全程声音较低沉，语调下滑，听起来情绪低落。,0.75,valid,,2.3198633750143927
+sample_012,1032_TSI_FEA_XX.wav,TSI,1032,Unspecified,fear,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音高或音量起伏变化,0.83,valid,,2.222227374993963
+sample_013,1032_TSI_SAD_XX.wav,TSI,1032,Unspecified,sad,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音调起伏或情绪波动。,0.79,valid,,2.098140999994939
+sample_014,1030_MTI_DIS_XX.wav,MTI,1030,Unspecified,disgust,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪波动和声调变化,0.8,valid,,2.4880440419947263
+sample_016,1030_MTI_FEA_XX.wav,MTI,1030,Unspecified,fear,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音高起伏或情绪波动。,0.86,valid,,2.287345041986555
+sample_017,1036_IEO_HAP_MD.wav,IEO,1036,Medium,happy,GPT-Audio-1.5,neutral,整个语音过程中语调平稳，没有明显的情绪起伏或音量变化,0.8,valid,,2.134306624997407
+sample_019,1032_TSI_ANG_XX.wav,TSI,1032,Unspecified,anger,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪波动或语气加重。,0.72,valid,,2.3073639170033857
+sample_020,1072_IEO_SAD_MD.wav,IEO,1072,Medium,sad,GPT-Audio-1.5,neutral,整个语音过程中语调平缓，无明显起伏或情绪波动。,0.85,valid,,2.3926569579925854
+sample_023,1018_IOM_NEU_XX.wav,IOM,1018,Unspecified,neutral,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.0115926660073455
+sample_026,1005_TAI_ANG_XX.wav,TAI,1005,Unspecified,anger,GPT-Audio-1.5,neutral,整段语音声调平稳、音量均匀，没有明显情绪起伏,0.83,valid,,4.727757874992676
+sample_027,1065_ITH_ANG_XX.wav,ITH,1065,Unspecified,anger,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪起伏或声音变化。,0.78,valid,,4.607511499983957
+sample_028,1091_ITS_DIS_XX.wav,ITS,1091,Unspecified,disgust,GPT-Audio-1.5,neutral,整句话语气平稳，没有明显的语调起伏或情绪波动，从头到尾保持一致的语速和音量。,0.66,valid,,4.763240790984128
+sample_029,1018_IOM_HAP_XX.wav,IOM,1018,Unspecified,happy,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显情绪起伏，声音强度和节奏均匀。,0.84,valid,,3.184149584005354
+sample_030,1072_IEO_DIS_MD.wav,IEO,1072,Medium,disgust,GPT-Audio-1.5,,,,call_failed,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)>,73.185884290986
+sample_031,1091_ITS_ANG_XX.wav,ITS,1091,Unspecified,anger,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.010013125021942
+sample_032,1076_IEO_ANG_HI.wav,IEO,1076,High,anger,GPT-Audio-1.5,,,,call_failed,<urlopen error _ssl.c:1000: The handshake operation timed out>,198.88482258401928
+sample_033,1055_IEO_SAD_HI.wav,IEO,1055,High,sad,GPT-Audio-1.5,,,,call_failed,<urlopen error _ssl.c:1000: The handshake operation timed out>,194.8120562910044
+sample_034,1076_IEO_DIS_HI.wav,IEO,1076,High,disgust,GPT-Audio-1.5,neutral,整段语音语调平稳、音量适中，没有明显的情绪波动,0.82,valid,,2.3539690829929896
+sample_035,1004_IEO_ANG_LO.wav,IEO,1004,Low,anger,GPT-Audio-1.5,neutral,整体语调平缓，没有明显的情绪波动或声音张力,0.72,valid,,2.3359019590134267
+sample_036,1030_MTI_HAP_XX.wav,MTI,1030,Unspecified,happy,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪起伏或高低变化。,0.75,valid,,2.4219108749821316
+sample_038,1032_TSI_HAP_XX.wav,TSI,1032,Unspecified,happy,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音高波动或情绪起伏,0.78,valid,,2.2798875420121476
+sample_039,1089_IEO_ANG_MD.wav,IEO,1089,Medium,anger,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪波动,0.78,valid,,2.308013292000396
+sample_042,1029_IEO_SAD_LO.wav,IEO,1029,Low,sad,GPT-Audio-1.5,neutral,整句话语速平稳，语调平直，没有明显的情绪波动。,0.78,valid,,2.5309334579796996
+sample_043,1029_IEO_ANG_LO.wav,IEO,1029,Low,anger,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪起伏。,0.83,valid,,2.2669765000173356
+sample_044,1014_IWL_ANG_XX.wav,IWL,1014,Unspecified,anger,GPT-Audio-1.5,neutral,整段语音语速平稳，音调没有明显波动,0.78,valid,,2.319163000007393
+sample_045,1014_IWL_HAP_XX.wav,IWL,1014,Unspecified,happy,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音高或音量波动。,0.82,valid,,2.316880875005154
+sample_047,1091_ITS_SAD_XX.wav,ITS,1091,Unspecified,sad,GPT-Audio-1.5,neutral,整句话语调平稳，没有明显的情绪起伏或音量变化,0.76,valid,,2.2891639589797705
+sample_049,1029_IEO_DIS_LO.wav,IEO,1029,Low,disgust,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音量起伏或情绪波动,0.77,valid,,2.5573784580046777
+sample_050,1072_IEO_FEA_MD.wav,IEO,1072,Medium,fear,GPT-Audio-1.5,neutral,整段语音语调平稳，音色和音量几乎没有波动,0.78,valid,,2.295539957995061
+sample_051,1012_IEO_HAP_HI.wav,IEO,1012,High,happy,GPT-Audio-1.5,neutral,整个语音语调平稳，没有明显的情绪波动或音量变化。,0.8,valid,,2.69242225002381
+sample_052,1082_DFA_SAD_XX.wav,DFA,1082,Unspecified,sad,GPT-Audio-1.5,neutral,整段语音语速平稳，音调没有明显波动，声音表现平淡。,0.89,valid,,2.282081917015603
+sample_053,1018_IOM_ANG_XX.wav,IOM,1018,Unspecified,anger,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.010026459000073
+sample_054,1091_ITS_FEA_XX.wav,ITS,1091,Unspecified,fear,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.012500790995546
+sample_055,1082_DFA_HAP_XX.wav,DFA,1082,Unspecified,happy,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.009590708010364
+sample_056,1004_IEO_HAP_LO.wav,IEO,1004,Low,happy,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.01270600000862
+sample_057,1028_WSI_HAP_XX.wav,WSI,1028,Unspecified,happy,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.011376415990526
+sample_058,1072_IEO_HAP_MD.wav,IEO,1072,Medium,happy,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.010239958995953
+sample_059,1070_IEO_SAD_LO.wav,IEO,1070,Low,sad,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.012492000008933
+sample_060,1012_IEO_FEA_HI.wav,IEO,1012,High,fear,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.012754916999256
+sample_061,1036_IEO_SAD_MD.wav,IEO,1036,Medium,sad,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.012237749993801
+sample_062,1078_TIE_FEA_XX.wav,TIE,1078,Unspecified,fear,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.010883542010561
+sample_063,1015_IWW_DIS_XX.wav,IWW,1015,Unspecified,disgust,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.009775499987882
+sample_064,1082_DFA_FEA_XX.wav,DFA,1082,Unspecified,fear,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,26.536208332981914
+sample_065,1076_IEO_FEA_HI.wav,IEO,1076,High,fear,GPT-Audio-1.5,anger,在开头语气中声音较为紧绷并伴有提高的声调，整体语速较快显得有些压迫感,0.71,valid,,2.3236411250254605
+sample_066,1018_IOM_SAD_XX.wav,IOM,1018,Unspecified,sad,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音高波动或情绪激动迹象,0.78,valid,,2.3246051659807563
+sample_067,1089_IEO_DIS_MD.wav,IEO,1089,Medium,disgust,GPT-Audio-1.5,neutral,整个语音过程中语调平稳，没有明显的高低变化或情绪波动,0.8,valid,,2.3024216250050813
+sample_068,1028_WSI_SAD_XX.wav,WSI,1028,Unspecified,sad,GPT-Audio-1.5,neutral,整段语音语速平稳，音调和音量没有明显起伏变化,0.75,valid,,2.276510290976148
+sample_069,1089_IEO_HAP_MD.wav,IEO,1089,Medium,happy,GPT-Audio-1.5,neutral,整段语音语调平稳，没有出现明显的情绪波动或声线变化,0.83,valid,,2.1309348329959903
+sample_070,1014_IWL_SAD_XX.wav,IWL,1014,Unspecified,sad,GPT-Audio-1.5,neutral,全程语速平稳，音调平直，没有明显的情绪波动,0.72,valid,,2.3748421250202227
+sample_071,1065_ITH_SAD_XX.wav,ITH,1065,Unspecified,sad,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音高波动或情绪起伏,0.76,valid,,2.391042415983975
+sample_072,1032_TSI_DIS_XX.wav,TSI,1032,Unspecified,disgust,GPT-Audio-1.5,neutral,从头到尾语调平稳，音量和语速都没有明显起伏,0.76,valid,,2.4149537080083974
+sample_073,1005_TAI_HAP_XX.wav,TAI,1005,Unspecified,happy,GPT-Audio-1.5,neutral,整句话语调平稳，没有明显的情绪波动或声调变化,0.83,valid,,2.383246125013102
+sample_074,1018_IOM_FEA_XX.wav,IOM,1018,Unspecified,fear,GPT-Audio-1.5,neutral,整体语调平稳，没有明显的音高起伏或情绪波动,0.73,valid,,2.3610082080122083
+sample_075,1004_IEO_DIS_LO.wav,IEO,1004,Low,disgust,GPT-Audio-1.5,neutral,整句语调平稳，没有明显的情绪起伏，声音平静均匀。,0.78,valid,,2.4026803750020918
+sample_076,1005_TAI_SAD_XX.wav,TAI,1005,Unspecified,sad,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪波动或声音变化。,0.76,valid,,2.555090541980462
+sample_079,1029_IEO_HAP_LO.wav,IEO,1029,Low,happy,GPT-Audio-1.5,neutral,整个语音语调平稳，没有明显的情绪波动,0.82,valid,,2.0190547500096727
+sample_080,1082_DFA_ANG_XX.wav,DFA,1082,Unspecified,anger,GPT-Audio-1.5,neutral,整句话的语调平稳，没有明显的情绪起伏,0.78,valid,,2.2342260830046143
+sample_082,1065_ITH_HAP_XX.wav,ITH,1065,Unspecified,happy,GPT-Audio-1.5,fear,从头到尾声音略显紧张，语调有些颤抖,0.73,valid,,2.344319124997128
+sample_083,1012_IEO_DIS_HI.wav,IEO,1012,High,disgust,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音高波动或情绪起伏,0.76,valid,,2.249260457989294
+sample_084,1018_IOM_DIS_XX.wav,IOM,1018,Unspecified,disgust,GPT-Audio-1.5,neutral,整段话语语调平稳，没有明显的情绪波动或变化。,0.73,valid,,2.3255965420103166
+sample_085,1028_WSI_ANG_XX.wav,WSI,1028,Unspecified,anger,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.008587958000135
+sample_086,1014_IWL_DIS_XX.wav,IWL,1014,Unspecified,disgust,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音高波动或情绪起伏,0.74,valid,,2.4128477920021396
+sample_090,1028_WSI_DIS_XX.wav,WSI,1028,Unspecified,disgust,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.0124992079799995
+sample_091,1078_TIE_ANG_XX.wav,TIE,1078,Unspecified,anger,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.008544209005777
+sample_092,1065_ITH_DIS_XX.wav,ITH,1065,Unspecified,disgust,GPT-Audio-1.5,neutral,整段话语语速平稳，音调没有明显波动，语气保持平和一致。,0.82,valid,,2.2357203329738695
+sample_093,1082_DFA_DIS_XX.wav,DFA,1082,Unspecified,disgust,GPT-Audio-1.5,neutral,整句话语调平稳，没有明显的音量波动或情绪起伏,0.78,valid,,2.161622375017032
+sample_094,1055_IEO_NEU_XX.wav,IEO,1055,Unspecified,neutral,GPT-Audio-1.5,,,,call_failed,<urlopen error _ssl.c:1000: The handshake operation timed out>,180.13807787498808
+sample_095,1029_IEO_FEA_LO.wav,IEO,1029,Low,fear,GPT-Audio-1.5,,,,call_failed,<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1017)>,66.94766708300449
+sample_096,1055_IEO_DIS_HI.wav,IEO,1055,High,disgust,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.014971500000684
+sample_097,1012_IEO_SAD_HI.wav,IEO,1012,High,sad,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.013266582973301
+sample_098,1065_ITH_FEA_XX.wav,ITH,1065,Unspecified,fear,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,12.42107345900149
+sample_099,1070_IEO_ANG_LO.wav,IEO,1070,Low,anger,GPT-Audio-1.5,neutral,整体语调平稳，没有明显的语气波动或情绪化的声音表现,0.82,valid,,2.290509500016924
+sample_100,1070_IEO_DIS_LO.wav,IEO,1070,Low,disgust,GPT-Audio-1.5,anger,说话人在开头语气较为尖锐，声音有明显的紧张感和强调,0.7,valid,,2.1892918329976965
+sample_101,1015_IWW_FEA_XX.wav,IWW,1015,Unspecified,fear,GPT-Audio-1.5,neutral,语气平稳没有明显的起伏变化，整体表现中性平淡,0.75,valid,,2.264265208010329
+sample_104,1091_ITS_HAP_XX.wav,ITS,1091,Unspecified,happy,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的音高或音量变化,0.68,valid,,2.222957457997836
+sample_106,1036_IEO_FEA_MD.wav,IEO,1036,Medium,fear,GPT-Audio-1.5,neutral,整句语调平稳，没有明显的音高起伏或情绪波动,0.78,valid,,3.268999750027433
+sample_107,1089_IEO_FEA_MD.wav,IEO,1089,Medium,fear,GPT-Audio-1.5,,,,call_failed,<urlopen error [Errno 61] Connection refused>,5.010824625001987
+sample_108,1036_IEO_DIS_MD.wav,IEO,1036,Medium,disgust,GPT-Audio-1.5,fear,整体语调提高且声音略显紧张，尤其在句尾有明显的颤抖感。,0.68,valid,,2.355214666982647
+sample_109,1004_IEO_FEA_LO.wav,IEO,1004,Low,fear,GPT-Audio-1.5,sad,整体语调较低沉，声线在句尾略有下沉，给人一种情绪低落的感觉。,0.73,valid,,2.7660032080020756
+sample_110,1015_IWW_ANG_XX.wav,IWW,1015,Unspecified,anger,GPT-Audio-1.5,neutral,整个语句语调平稳，没有明显的情绪波动,0.72,valid,,2.5071981670043897
+sample_111,1030_MTI_ANG_XX.wav,MTI,1030,Unspecified,anger,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪波动或重音变化,0.83,valid,,3.0138384999881964
+sample_112,1015_IWW_SAD_XX.wav,IWW,1015,Unspecified,sad,GPT-Audio-1.5,neutral,整个语音过程中语调平稳，没有明显的情绪波动或力度变化。,0.76,valid,,2.471671042003436
+sample_114,1076_IEO_SAD_HI.wav,IEO,1076,High,sad,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪波动或强调,0.72,valid,,2.504691999987699
+sample_118,1070_IEO_HAP_LO.wav,IEO,1070,Low,happy,GPT-Audio-1.5,neutral,整段语音语调平稳，没有明显的情绪起伏,0.85,valid,,2.108745292003732
+sample_120,1072_IEO_ANG_MD.wav,IEO,1072,Medium,anger,GPT-Audio-1.5,neutral,整个语音过程中语调平稳，没有明显的高低起伏，声音表现平淡,0.76,valid,,2.4575745000038296

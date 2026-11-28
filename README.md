@@ -2,7 +2,7 @@
 
 同一句话换一种情绪说出来，模型能否听出差别？即使情绪判对了，它提到的停顿、升调或音量变化能否在原声里找到？本项目在同一批 CREMA-D 录音上比较四款模型，分别评价六类情绪判断和声学证据质量。
 
-**当前进度（2026-11-28）**：已实现四模型调用、断点续跑、分类评分和核听表导出，通过本地模拟接口验证，并在一条 SECap 中文录音上验证了声学特征提取。正式评测须使用组织方的 120 条清单；仓库尚无该清单、四模型逐条预测或正式指标。[评测脚本建模说明](docs/评测脚本建模说明.md)
+**当前进度（2026-11-28）**：已用 GPT-Audio-1.5 在公开 CREMA-D 抽取的 120 条录音上完成单模型预评测，对首轮连接失败的 26 条补跑后，120 条均返回合规 JSON，判对 33 条，Accuracy 为 27.5%，Macro-F1 为 0.2217。[补跑后指标](artifacts/gpt_audio_cremad_pilot/retry_26/metrics.csv)。正式四模型评测待组织方清单与其余模型就绪。[本次结果与案例](artifacts/gpt_audio_cremad_pilot/README.md) · [评测建模说明](docs/评测脚本建模说明.md)
 
 ## 仓库目录
 
@@ -53,7 +53,16 @@ python3.10 -m venv .venv
 .venv/bin/python src/score_evaluation.py evaluation
 ```
 
+只运行一个已就绪的模型时，配置文件可以只写该模型。请为单模型结果指定独立目录；评分与核听表会根据实际运行模型生成。
+
+```bash
+.venv/bin/python src/evaluate.py manifest.csv AudioWAV endpoints.json evaluation-gpt --model GPT-Audio-1.5
+.venv/bin/python src/score_evaluation.py evaluation-gpt
+```
+
 evaluate.py 在发请求前向 run.sqlite 登记样本与模型组合。重复执行相同命令会跳过已登记组合；进程中断时正在调用的一条记为结果未知，计错且不重发。评分应在推理进程退出后运行。predictions.jsonl 保留原始返回、版本、参数及用量。费用字段只汇总接口明确返回的 usage.cost，未返回费用时留空，闭源接口需结合账单补录并核对币种。Gemini 的实际版本取 modelVersion。
+
+评分命令同时生成 `normalized_predictions.jsonl`。每行按 `sample_id` 和 `model` 对应一次调用，保留原始解析状态 `raw_status`。处理脚本接受原生 JSON、单个 Markdown 代码围栏包裹的 JSON，以及用英文键名和中英文冒号逐行标注的三个字段。校验通过后，`output` 保存 emotion、evidence、confidence，`status` 标明原本合规（`valid`）或经整理合规（`normalized`）。缺字段、标签越界或调用失败时，`output` 为 `null`。正式指标继续按原始回答计算。
 
 评分输出逐条 CSV/JSONL、分类与强度指标、四张混淆矩阵及模型对比 SVG。同文本配对与错判分歧清单供选取展示案例。listening.csv 按每类 4 条固定抽样，四模型共用同一批音频。人工填写 position、heard 和 score 后再次运行评分命令即可更新 evidence_quality.csv；已填写的核听表会保留。未知结果单列，延迟采用有返回或失败记录的请求耗时。
 

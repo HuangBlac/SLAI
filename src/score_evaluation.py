@@ -11,6 +11,7 @@ from pathlib import Path
 import numpy as np
 
 from evaluate import INTENSITIES, LABELS, MODELS
+from normalize_output import normalize
 
 CLASSES = tuple(LABELS.values())
 
@@ -51,22 +52,29 @@ def report(folder):
         raise ValueError("Missing run.sqlite")
     with sqlite3.connect(dbfile) as db:
         setup = json.loads(db.execute("SELECT data FROM setup WHERE id=1").fetchone()[0])
+        models = [model for model in MODELS if model in setup["models"]]
         samples = {s["sample_id"]: s for s in setup["samples"]}
         data = []
         for sid, model, raw in db.execute("SELECT sample,model,data FROM predictions ORDER BY sample,model"):
             cfg = setup["models"][model]
             data.append(dict(samples[sid], model=model, requested_id=cfg["id"],
                              parameters=cfg.get("parameters", {}), **json.loads(raw)))
-    if len(data) != len(samples)*len(MODELS):
+    if len(data) != len(samples)*len(models):
         raise ValueError("Incomplete run; resume evaluate.py before scoring")
     with (folder/"predictions.jsonl").open("w") as stream:
         for r in data:
             print(json.dumps(r, ensure_ascii=False), file=stream)
+    with (folder / "normalized_predictions.jsonl").open("w", encoding="utf-8") as stream:
+        for row in data:
+            status, output = normalize(row)
+            entry = dict(sample_id=row["sample_id"], model=row["model"],
+                         raw_status=row["status"], status=status, output=output)
+            print(json.dumps(entry, ensure_ascii=False, allow_nan=False), file=stream)
     columns = ["sample_id","filename","sentence","speaker","intensity","truth","model","emotion",
                "evidence","confidence","status","error","latency_s"]
     table(folder/"predictions.csv", columns, data)
     means, per_class, strengths, confusions = [], [], [], []
-    for model in MODELS:
+    for model in models:
         rows = [r for r in data if r["model"] == model]
         counts = Counter((r["truth"], r.get("emotion","invalid")) for r in rows)
         scores = []
@@ -100,7 +108,7 @@ def report(folder):
     for name, rows in [("metrics",means),("per_class",per_class),("intensities",strengths)]:
         table(folder/f"{name}.csv", rows[0].keys(), rows)
     table(folder/"top_confusions.csv", ["model","truth","predicted","count"], confusions)
-    svg(folder/"comparison.svg","Four-model comparison",MODELS,["Accuracy","Macro-F1"],
+    svg(folder/"comparison.svg","Classification metrics",models,["Accuracy","Macro-F1"],
         [[r["accuracy"],r["macro_f1"]] for r in means],1,3)
     rng = random.Random(42)
     selected = set()
@@ -120,7 +128,7 @@ def report(folder):
     with review.open(encoding="utf-8-sig") as stream:
         annotated = list(csv.DictReader(stream))
     quality = []
-    for model in MODELS:
+    for model in models:
         scores = [int(r["score"]) for r in annotated if r["model"]==model and r["score"].strip()]
         if any(s not in (0,1,2) for s in scores):
             raise ValueError("Listening scores must be 0, 1 or 2")
