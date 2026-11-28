@@ -1,0 +1,12 @@
+[project]
+name = "finegrained-speech-eval"
+version = "0.1.0"
+description = "Fine-grained speech emotion evaluation and acoustic-evidence audit pipeline"
+requires-python = ">=3.10"
+
+[project.scripts]
+speech-eval = "finegrained_speech_eval.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
