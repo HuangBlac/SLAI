@@ -1,0 +1,30 @@
+{
+  "Qwen2.5-Omni-7B": {
+    "protocol": "chat",
+    "url": "https://replace.invalid/v1/chat/completions",
+    "id": "DEPLOYMENT",
+    "key_env": "QWEN_KEY",
+    "parameters": {}
+  },
+  "MiniCPM-o 2.6": {
+    "protocol": "chat",
+    "url": "https://replace.invalid/v1/chat/completions",
+    "id": "DEPLOYMENT",
+    "key_env": "MINICPM_KEY",
+    "parameters": {}
+  },
+  "GPT-Audio-1.5": {
+    "protocol": "chat",
+    "url": "https://replace.invalid/v1/chat/completions",
+    "id": "DEPLOYMENT",
+    "key_env": "GPT_AUDIO_KEY",
+    "parameters": {}
+  },
+  "Gemini 3.8 Flash": {
+    "protocol": "gemini",
+    "url": "https://replace.invalid/v1beta/models/DEPLOYMENT:generateContent",
+    "id": "DEPLOYMENT",
+    "key_env": "GEMINI_KEY",
+    "parameters": {}
+  }
+}

@@ -2,11 +2,11 @@
 
 同一句话换一种情绪说出来，模型能否听出差别？即使情绪判对了，它提到的停顿、升调或音量变化能否在原声里找到？本项目在同一批 CREMA-D 录音上比较四款模型，分别评价六类情绪判断和声学证据质量。
 
-**当前进度（2026-11-28）**：已整理统一提示词、JSON 输出约定和评分方案，并在一条 SECap 中文录音上验证了声学特征提取。正式评测须使用组织方的 120 条清单；仓库尚无该清单、四模型逐条预测或正式指标。[评测脚本建模说明](docs/评测脚本建模说明.md)
+**当前进度（2026-11-28）**：已实现四模型调用、断点续跑、分类评分和核听表导出，通过本地模拟接口验证，并在一条 SECap 中文录音上验证了声学特征提取。正式评测须使用组织方的 120 条清单；仓库尚无该清单、四模型逐条预测或正式指标。[评测脚本建模说明](docs/评测脚本建模说明.md)
 
 ## 仓库目录
 
-- [src/](src/) 存放声学特征提取脚本、单条音频 Colab 脚本和 Notebook。
+- [src/](src/) 存放正式评测入口、声学特征提取脚本及预实验 Notebook。
 - [docs/](docs/) 存放评测方案和[考核说明](docs/深圳河套学院秋令营实训-考核说明.pdf)。
 - [artifacts/](artifacts/) 存放样本录音、测量结果和模型原始回答。
 
@@ -39,7 +39,23 @@ python3.10 -m venv .venv
 .venv/bin/python src/extract_acoustics.py artifacts/tx_emotion_00201000107/source.wav artifacts/tx_emotion_00201000107/acoustics --syllables 16
 ```
 
-输出含 pitch.csv、rms.csv、mfcc.csv 和 summary.json。正式四模型批量推理与评分入口待实现。
+输出含 pitch.csv、rms.csv、mfcc.csv 和 summary.json。
+
+## 运行正式评测
+
+环境沿用上文的 Python 3.10 和声学依赖。将组织方清单整理为 UTF-8 CSV，必填列为 `sample_id,filename`，文件名保留 CREMA-D 原名，音频放在同一个目录。可选列 `syllables` 填写按实际发音核对的音节数。脚本检查样本与文件名唯一、六类各 20 条，并记录音频哈希。
+
+复制 [模型接口配置示例](docs/endpoints.example.json)，将 url 换成组织方提供的完整 POST 地址，id 换成实际部署或 API 标识。chat 模式需要兼容 Chat Completions 的 input_audio 输入和文本回答；gemini 模式需要包含模型 ID 和 generateContent 操作的完整 URL。开源模型使用组织方部署的兼容接口；若只提供本地权重，须另接原生推理适配器。key_env 是密钥环境变量名，无鉴权的本地服务可删除该字段。URL 中不要写密钥。parameters 用于记录并传送该接口支持的推理参数。统一提示词见[实际调用文本](src/emotion_prompt.txt)。
+
+```bash
+.venv/bin/python src/evaluate.py manifest.csv AudioWAV endpoints.json evaluation
+.venv/bin/python src/batch_acoustics.py manifest.csv AudioWAV evaluation/acoustics
+.venv/bin/python src/score_evaluation.py evaluation
+```
+
+evaluate.py 在发请求前向 run.sqlite 登记样本与模型组合。重复执行相同命令会跳过已登记组合；进程中断时正在调用的一条记为结果未知，计错且不重发。评分应在推理进程退出后运行。predictions.jsonl 保留原始返回、版本、参数及用量。费用字段只汇总接口明确返回的 usage.cost，未返回费用时留空，闭源接口需结合账单补录并核对币种。Gemini 的实际版本取 modelVersion。
+
+评分输出逐条 CSV/JSONL、分类与强度指标、四张混淆矩阵及模型对比 SVG。同文本配对与错判分歧清单供选取展示案例。listening.csv 按每类 4 条固定抽样，四模型共用同一批音频。人工填写 position、heard 和 score 后再次运行评分命令即可更新 evidence_quality.csv；已填写的核听表会保留。未知结果单列，延迟采用有返回或失败记录的请求耗时。
 
 ## 交付与验收
 
