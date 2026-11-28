@@ -1,2 +1,5 @@
 /AGENTS.md
 /.venv/
+
+/.local/
+__pycache__/

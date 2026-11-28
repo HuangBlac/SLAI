@@ -2,7 +2,13 @@
 
 同一句话换一种情绪说出来，模型能否听出差别？即使情绪判对了，它提到的停顿、升调或音量变化能否在原声里找到？本项目在同一批 CREMA-D 录音上比较四款模型，分别评价六类情绪判断和声学证据质量。
 
-**当前进度（2026-11-28）**：已整理统一提示词、JSON 输出约定和评分方案，并在一条 SECap 中文录音上验证了声学特征提取。正式评测须使用组织方的 120 条清单；仓库尚无该清单、四模型逐条预测或正式指标。[评测脚本建模说明](评测脚本建模说明.md)
+**当前进度（2026-11-28）**：已整理统一提示词、JSON 输出约定和评分方案，并在一条 SECap 中文录音上验证了声学特征提取。正式评测须使用组织方的 120 条清单；仓库尚无该清单、四模型逐条预测或正式指标。[评测脚本建模说明](docs/评测脚本建模说明.md)
+
+## 仓库目录
+
+- [src/](src/) 存放声学特征提取脚本、单条音频 Colab 脚本和 Notebook。
+- [docs/](docs/) 存放评测方案和[考核说明](docs/深圳河套学院秋令营实训-考核说明.pdf)。
+- [artifacts/](artifacts/) 存放样本录音、测量结果和模型原始回答。
 
 ## 正式评测怎么做
 
@@ -30,10 +36,10 @@
 ```bash
 python3.10 -m venv .venv
 .venv/bin/python -m pip install numpy==2.2.6 praat-parselmouth==0.4.7
-.venv/bin/python extract_acoustics.py artifacts/tx_emotion_00201000107/source.wav artifacts/tx_emotion_00201000107/acoustics --syllables 16
+.venv/bin/python src/extract_acoustics.py artifacts/tx_emotion_00201000107/source.wav artifacts/tx_emotion_00201000107/acoustics --syllables 16
 ```
 
-输出含 pitch.csv、rms.csv、mfcc.csv 和 summary.json。仓库中的 [crema_eval.py](crema_eval.py) 与 [crema_evidence.py](crema_evidence.py) 属于早期监督分类实验；正式四模型批量推理与评分入口待实现。
+输出含 pitch.csv、rms.csv、mfcc.csv 和 summary.json。正式四模型批量推理与评分入口待实现。
 
 ## 交付与验收
 
